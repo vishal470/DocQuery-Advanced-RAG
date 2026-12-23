@@ -1,0 +1,13 @@
+
+langchain
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langchain-chroma
+chromadb
+pymupdf
+python-dotenv
+google-genai
+rank-bm25
+sentence-transformers
+numpy
